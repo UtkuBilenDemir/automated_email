@@ -1,0 +1,15 @@
+# Example recipients file
+# Copy this file to `recipients.csv` and replace the example data.
+# Columns:
+# - email        (required)  : recipient email address
+# - first_name   (optional)  : used in the email template
+# - last_name    (optional)  : used in the email template
+# - send         (optional)  : yes/true/1 to send; no/false/0 to skip
+# - subject      (optional)  : overrides the default subject
+# - attachments  (optional)  : semicolon-separated filenames from ./attachments/
+
+email,first_name,last_name,send,subject,attachments
+alice@example.org,Alice,Example,yes,Welcome to the project!,
+bob@example.org,Bob,Example,no,This will not be sent,
+carol@example.org,Carol,Example,yes,,agenda.pdf;overview.png
+dave@example.org,Dave,Example,yes,Custom subject for Dave,

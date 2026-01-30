@@ -1,0 +1,28 @@
+<!--
+Example email template for automated_email
+
+Available variables come from CSV column names.
+Common ones:
+- first_name
+- last_name
+- email
+- subject (if you want to reference it)
+-->
+
+<p>Hi {{ first_name }},</p>
+
+<p>
+  welcome to the project. This is an example email sent via the
+  <strong>automated_email</strong> bulk mailer.
+</p>
+
+{% if last_name %}
+<p>
+  We have you listed as <em>{{ first_name }} {{ last_name }}</em>.
+</p>
+{% endif %}
+
+<p>
+  Best regards,<br>
+  Whatever.
+</p>
