@@ -1,3 +1,16 @@
+# Project speficic
+# ---- Data (real recipients must never be committed) ----
+data/*.csv
+!data/*example*.csv
+
+# ---- Templates (only examples are tracked) ----
+templates/*.html
+!templates/*example*.html
+
+# ---- Attachments (never commit real files) ----
+attachments/
+
+# -----------------------------------------------------------------------------
 # --- Python, Jupyter, env ---
 __pycache__/
 *.pyc
