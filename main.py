@@ -11,18 +11,18 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         "--csv",
         type=Path,
-        default=Path("data/recipients.csv"),
+        default=Path("data/test_recipients.csv"),
         help="Path to recipients CSV.",
     )
     p.add_argument(
         "--template",
         type=Path,
-        default=Path("templates/email.html"),
+        default=Path("templates/test_email.html"),
         help="Path to HTML template.",
     )
     p.add_argument(
         "--subject",
-        default=None,
+        default="THIS IS A TEST",
         help="Default subject (used if CSV has no subject column).",
     )
     p.add_argument(
